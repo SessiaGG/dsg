@@ -1,0 +1,15 @@
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\bin\Debug\ExamSulemanov.exe.config
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\bin\Debug\ExamSulemanov.exe
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\bin\Debug\ExamSulemanov.pdb
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.csproj.AssemblyReference.cache
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\MainWindow.baml
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\MainWindow.g.cs
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\App.g.cs
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov_MarkupCompile.cache
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.g.resources
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.Properties.Resources.resources
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.csproj.GenerateResource.cache
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.csproj.CoreCompileInputs.cache
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.exe
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.pdb
+D:\Users\1213-12\Documents\Экзамен\ExamSulemanov\obj\Debug\ExamSulemanov.exe.config
